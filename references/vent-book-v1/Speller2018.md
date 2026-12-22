@@ -9,7 +9,7 @@ layout: default
 </div>
 
 <div class="ref-note">
-  If file does not load below, just do a hard refresh - Mac: cmd+shift/opt+R; PC: crtl+shift+R or ctrl+F5
+  If file does not load below, just do a hard refresh - Mac: cmd+shift/opt+R; PC: ctrl+shift+R or ctrl+F5
   
   Also: we never did archive the audio portion of this page and, sadly, it is no longer available...
 </div>

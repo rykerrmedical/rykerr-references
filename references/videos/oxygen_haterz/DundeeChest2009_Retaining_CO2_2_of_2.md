@@ -8,6 +8,10 @@ layout: default
   <a href="https://archive.org/details/oxygen-haterz-references/Video_High_Oxygen_Shunt.mp4" target="_blank" class="ref-link">View Video on Archive.org</a>
 </div>
 
+<div class="ref-note">
+  If file does not load below, just do a hard refresh - Mac: cmd+shift/opt+R; PC: ctrl+shift+R or ctrl+F5
+</div>
+
 <div class="ref-frame-container">
   <iframe id="ref-frame" src="https://archive.org/details/oxygen-haterz-references/Video_High_Oxygen_Shunt.mp4"></iframe>
 </div>
