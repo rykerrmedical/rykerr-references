@@ -8,7 +8,7 @@ layout: default
   <a href="https://archive.org/download/perfusion-index-video/3-genderen-2015.pdf" target="_blank" class="ref-link">View PDF on Archive.org</a>
 </div>
 
-Synposis provided here.  Scroll down for full article.:
+Synopsis provided here.  Scroll down for full article.:
 
 Summary: van Genderen et al. (2015). Early peripheral perfusion-guided fluid therapy in patients with septic shock. American Journal of Respiratory and Critical Care Medicine (research letter).
 
